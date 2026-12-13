@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-13T04:39:40.926Z",
+  "atualizadoEm": "2026-12-13T21:54:51.889Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -193,6 +193,46 @@ window.CONECFERTA_DADOS = {
       "origem": "manual"
     },
     {
+      "id": "shopee-22494456015",
+      "loja": "shopee",
+      "titulo": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
+      "preco": 22.37,
+      "precoOriginal": 46.6,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
+      "link": "https://s.shopee.com.br/70MS6gsWW7",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-58214853079",
+      "loja": "shopee",
+      "titulo": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
+      "preco": 19.99,
+      "precoOriginal": 68.93,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
+      "link": "https://s.shopee.com.br/6AnL79vhCy",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-40331456554",
+      "loja": "shopee",
+      "titulo": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
+      "preco": 20.37,
+      "precoOriginal": 30.4,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4",
+      "link": "https://s.shopee.com.br/60TuuqwKXx",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-58208889792",
+      "loja": "shopee",
+      "titulo": "Fone de Ouvido Bluetooth 5.0 Sem Fio Headset Bateria de Longa Duração Fone Corrida Academia",
+      "preco": 46.99,
+      "precoOriginal": 79.64,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mozd89yz0xdx96",
+      "link": "https://s.shopee.com.br/6VQBVluQX4",
+      "origem": "api"
+    },
+    {
       "id": "shopee-22192647025",
       "loja": "shopee",
       "titulo": "caneca Kit Garrafa Térmica Vacuum Bottle Inox 500ml + 3 Xícaras Bebidas Fria ou Quente",
@@ -226,8 +266,8 @@ window.CONECFERTA_DADOS = {
       "id": "shopee-45963749827",
       "loja": "shopee",
       "titulo": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
-      "preco": 49.99,
-      "precoOriginal": 99.98,
+      "preco": 34.99,
+      "precoOriginal": 69.98,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
       "link": "https://s.shopee.com.br/3B9iOYwYi6",
       "origem": "api"
@@ -270,46 +310,6 @@ window.CONECFERTA_DADOS = {
       "precoOriginal": 17.89,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
       "link": "https://s.shopee.com.br/gSNPyAc5t",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-51417153718",
-      "loja": "shopee",
-      "titulo": "Camiseta Masculino Light T-shirt Insider",
-      "preco": 59,
-      "precoOriginal": 190.32,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259e-mslnrdtqst1l4f",
-      "link": "https://s.shopee.com.br/3LT8as9C1L",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-22393516179",
-      "loja": "shopee",
-      "titulo": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
-      "preco": 29.9,
-      "precoOriginal": 49.83,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
-      "link": "https://s.shopee.com.br/3B9iOZ9pMK",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-23793879757",
-      "loja": "shopee",
-      "titulo": "Daily T-shirt Insider",
-      "preco": 75,
-      "precoOriginal": 138.89,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82600-mlbw7dkwakudc3",
-      "link": "https://s.shopee.com.br/30qICGAShJ",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-58206364649",
-      "loja": "shopee",
-      "titulo": "Blusa Regata Alcinha Casual Verão Confortável Suplex Poliamida Com Forro",
-      "preco": 18.65,
-      "precoOriginal": 33.91,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrgp2tovku115a",
-      "link": "https://s.shopee.com.br/2qWrzxB62I",
       "origem": "api"
     }
   ]
