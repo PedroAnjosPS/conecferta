@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-13T21:54:51.889Z",
+  "atualizadoEm": "2026-12-14T14:28:55.755Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -196,8 +196,8 @@ window.CONECFERTA_DADOS = {
       "id": "shopee-22494456015",
       "loja": "shopee",
       "titulo": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
-      "preco": 22.37,
-      "precoOriginal": 46.6,
+      "preco": 24.87,
+      "precoOriginal": 46.92,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
       "link": "https://s.shopee.com.br/70MS6gsWW7",
       "origem": "api"
@@ -223,93 +223,13 @@ window.CONECFERTA_DADOS = {
       "origem": "api"
     },
     {
-      "id": "shopee-58208889792",
+      "id": "shopee-48717947960",
       "loja": "shopee",
-      "titulo": "Fone de Ouvido Bluetooth 5.0 Sem Fio Headset Bateria de Longa Duração Fone Corrida Academia",
-      "preco": 46.99,
-      "precoOriginal": 79.64,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mozd89yz0xdx96",
-      "link": "https://s.shopee.com.br/6VQBVluQX4",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-22192647025",
-      "loja": "shopee",
-      "titulo": "caneca Kit Garrafa Térmica Vacuum Bottle Inox 500ml + 3 Xícaras Bebidas Fria ou Quente",
-      "preco": 29.98,
-      "precoOriginal": 59.96,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m9srcfiqmq8s1a",
-      "link": "https://s.shopee.com.br/3g5yzTueh9",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-58201874378",
-      "loja": "shopee",
-      "titulo": "Tampa com canudo para Copo Termico 1200ML, com canudo Flip para Drinks (NAO VEM COPO)",
-      "preco": 10,
-      "precoOriginal": null,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mqxqqzgzl5vqe3",
-      "link": "https://s.shopee.com.br/2qWrzwxpO0",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-52858085838",
-      "loja": "shopee",
-      "titulo": "Garrafa Térmica Cabo Madeira Para Café 1l",
-      "preco": 44.99,
-      "precoOriginal": 80.34,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
-      "link": "https://s.shopee.com.br/2gDRndySiz",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-45963749827",
-      "loja": "shopee",
-      "titulo": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
-      "preco": 34.99,
-      "precoOriginal": 69.98,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
-      "link": "https://s.shopee.com.br/3B9iOYwYi6",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-22099046331",
-      "loja": "shopee",
-      "titulo": "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organizador com Adesivo",
-      "preco": 11.45,
-      "precoOriginal": 42.41,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
-      "link": "https://s.shopee.com.br/W8xDfBFQo",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-21797631048",
-      "loja": "shopee",
-      "titulo": "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos",
+      "titulo": "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequado Branco",
       "preco": 19.98,
-      "precoOriginal": 49.95,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
-      "link": "https://s.shopee.com.br/LpX1MBsln",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-23093960843",
-      "loja": "shopee",
-      "titulo": "Pasta Sanfonada Para Documento Com 12 Divisórias E Pasta Prancheta Tamanho A4 Escritório Escolar",
-      "preco": 11.45,
-      "precoOriginal": 27.26,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9elqqn7nixzee",
-      "link": "https://s.shopee.com.br/qlncH9yku",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-58203349505",
-      "loja": "shopee",
-      "titulo": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
-      "preco": 17.53,
-      "precoOriginal": 17.89,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
-      "link": "https://s.shopee.com.br/gSNPyAc5t",
+      "precoOriginal": 68.9,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mt7fxycgurra13",
+      "link": "https://s.shopee.com.br/7AftPGfrE4",
       "origem": "api"
     }
   ]
