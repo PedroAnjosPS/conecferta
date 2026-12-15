@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-14T14:28:55.755Z",
+  "atualizadoEm": "2026-12-15T14:08:52.165Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -193,43 +193,43 @@ window.CONECFERTA_DADOS = {
       "origem": "manual"
     },
     {
-      "id": "shopee-22494456015",
+      "id": "shopee-51417153718",
       "loja": "shopee",
-      "titulo": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
-      "preco": 24.87,
-      "precoOriginal": 46.92,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
-      "link": "https://s.shopee.com.br/70MS6gsWW7",
+      "titulo": "Camiseta Masculino Light T-shirt Insider",
+      "preco": 54,
+      "precoOriginal": 186.21,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b7-mslhqk1j553638",
+      "link": "https://s.shopee.com.br/3LT8as9C1L",
       "origem": "api"
     },
     {
-      "id": "shopee-58214853079",
+      "id": "shopee-22393516179",
       "loja": "shopee",
-      "titulo": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
-      "preco": 19.99,
-      "precoOriginal": 68.93,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
-      "link": "https://s.shopee.com.br/6AnL79vhCy",
+      "titulo": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
+      "preco": 39.9,
+      "precoOriginal": 49.87,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
+      "link": "https://s.shopee.com.br/3B9iOZ9pMK",
       "origem": "api"
     },
     {
-      "id": "shopee-40331456554",
+      "id": "shopee-23793879757",
       "loja": "shopee",
-      "titulo": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
-      "preco": 20.37,
-      "precoOriginal": 30.4,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4",
-      "link": "https://s.shopee.com.br/60TuuqwKXx",
+      "titulo": "Daily T-shirt Insider",
+      "preco": 75,
+      "precoOriginal": 138.89,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zto-mimqzrbp86is9a",
+      "link": "https://s.shopee.com.br/30qICGAShJ",
       "origem": "api"
     },
     {
-      "id": "shopee-48717947960",
+      "id": "shopee-58206364649",
       "loja": "shopee",
-      "titulo": "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequado Branco",
-      "preco": 19.98,
-      "precoOriginal": 68.9,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mt7fxycgurra13",
-      "link": "https://s.shopee.com.br/7AftPGfrE4",
+      "titulo": "Blusa Regata Alcinha Casual Verão Confortável Suplex Poliamida Com Forro",
+      "preco": 18.65,
+      "precoOriginal": 33.91,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrgp2tovku115a",
+      "link": "https://s.shopee.com.br/2qWrzxB62I",
       "origem": "api"
     }
   ]
