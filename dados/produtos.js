@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-17T13:25:44.873Z",
+  "atualizadoEm": "2026-12-17T22:14:47.948Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -230,6 +230,46 @@ window.CONECFERTA_DADOS = {
       "precoOriginal": 41.98,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-82626-mj6phdnol9moe1",
       "link": "https://s.shopee.com.br/6q37izPSCc",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-22192647025",
+      "loja": "shopee",
+      "titulo": "caneca Kit Garrafa Térmica Vacuum Bottle Inox 500ml + 3 Xícaras Bebidas Fria ou Quente",
+      "preco": 34.98,
+      "precoOriginal": 60.31,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m9srcfiqmq8s1a",
+      "link": "https://s.shopee.com.br/7fcEEIHmeu",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-58201874378",
+      "loja": "shopee",
+      "titulo": "Tampa com canudo para Copo Termico 1200ML, com canudo Flip para Drinks (NAO VEM COPO)",
+      "preco": 10,
+      "precoOriginal": null,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mqxqqzgzl5vqe3",
+      "link": "https://s.shopee.com.br/7pveQbH9Jx",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-52858085838",
+      "loja": "shopee",
+      "titulo": "Garrafa Térmica Cabo Madeira Para Café 1l",
+      "preco": 44.99,
+      "precoOriginal": 80.34,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
+      "link": "https://s.shopee.com.br/7KzNpgJ3Ks",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-45963749827",
+      "loja": "shopee",
+      "titulo": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
+      "preco": 34.99,
+      "precoOriginal": 69.98,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
+      "link": "https://s.shopee.com.br/7VIo1zIPzv",
       "origem": "api"
     },
     {
