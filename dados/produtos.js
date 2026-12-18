@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-18T05:36:01.091Z",
+  "atualizadoEm": "2026-12-18T12:59:14.397Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -193,43 +193,43 @@ window.CONECFERTA_DADOS = {
       "origem": "manual"
     },
     {
-      "id": "shopee-22494456015",
+      "id": "shopee-22192647025",
       "loja": "shopee",
-      "titulo": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
-      "preco": 24.87,
-      "precoOriginal": 48.76,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
-      "link": "https://s.shopee.com.br/7KzOJuNYBf",
+      "titulo": "caneca Kit Garrafa Térmica Vacuum Bottle Inox 500ml + 3 Xícaras Bebidas Fria ou Quente",
+      "preco": 34.98,
+      "precoOriginal": 60.31,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m9srcfiqmq8s1a",
+      "link": "https://s.shopee.com.br/7fcEEIHmeu",
       "origem": "api"
     },
     {
-      "id": "shopee-40331456554",
+      "id": "shopee-58201874378",
       "loja": "shopee",
-      "titulo": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
-      "preco": 20.37,
-      "precoOriginal": 30.4,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4",
-      "link": "https://s.shopee.com.br/7Afy7bOBWe",
+      "titulo": "Tampa com canudo para Copo Termico 1200ML, com canudo Flip para Drinks (NAO VEM COPO)",
+      "preco": 10,
+      "precoOriginal": null,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mqxqqzgzl5vqe3",
+      "link": "https://s.shopee.com.br/7pveQbH9Jx",
       "origem": "api"
     },
     {
-      "id": "shopee-48717947960",
+      "id": "shopee-52858085838",
       "loja": "shopee",
-      "titulo": "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequado Branco",
-      "preco": 19.98,
-      "precoOriginal": 68.9,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mt7fxycgurra13",
-      "link": "https://s.shopee.com.br/70MXvIOord",
+      "titulo": "Garrafa Térmica Cabo Madeira Para Café 1l",
+      "preco": 44.99,
+      "precoOriginal": 80.34,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
+      "link": "https://s.shopee.com.br/7KzNpgJ3Ks",
       "origem": "api"
     },
     {
-      "id": "shopee-23798855636",
+      "id": "shopee-45963749827",
       "loja": "shopee",
-      "titulo": "Fone de Ouvido TWS Sem Fio Intra-Auricular Bluetooth 5.0 Bateria Longa Estéreo HD",
-      "preco": 20.99,
-      "precoOriginal": 41.98,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82626-mj6phdnol9moe1",
-      "link": "https://s.shopee.com.br/6q37izPSCc",
+      "titulo": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
+      "preco": 34.99,
+      "precoOriginal": 69.98,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
+      "link": "https://s.shopee.com.br/7VIo1zIPzv",
       "origem": "api"
     },
     {
@@ -238,7 +238,7 @@ window.CONECFERTA_DADOS = {
       "titulo": "Camiseta Masculino Light T-shirt Insider",
       "preco": 54,
       "precoOriginal": 186.21,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259i-mslho0ubry14d7",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259f-mslnrazy2k1y1f",
       "link": "https://s.shopee.com.br/6L6sChzPSD",
       "origem": "api"
     },
@@ -253,23 +253,23 @@ window.CONECFERTA_DADOS = {
       "origem": "api"
     },
     {
+      "id": "shopee-23793879757",
+      "loja": "shopee",
+      "titulo": "Daily T-shirt Insider",
+      "preco": 115.37,
+      "precoOriginal": 139,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zto-mimqzrbp86is9a",
+      "link": "https://s.shopee.com.br/50bV6hCBfh",
+      "origem": "api"
+    },
+    {
       "id": "shopee-58206364649",
       "loja": "shopee",
       "titulo": "Blusa Regata Alcinha Casual Verão Confortável Suplex Poliamida Com Forro",
       "preco": 18.65,
       "precoOriginal": 33.91,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrgp2tovku115a",
-      "link": "https://s.shopee.com.br/60U1o60g8B",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-44553066762",
-      "loja": "shopee",
-      "titulo": "Regata Feminina Blusa Alça fina Poliamida Premium Fitness Casual com Bojo Removível",
-      "preco": 54.95,
-      "precoOriginal": 99.91,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjughleg1zwic3",
-      "link": "https://s.shopee.com.br/5qAbbn1JTA",
+      "link": "https://s.shopee.com.br/4qI4uOCp0g",
       "origem": "api"
     }
   ]
