@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-18T12:59:14.397Z",
+  "atualizadoEm": "2026-12-18T22:09:39.261Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -233,12 +233,52 @@ window.CONECFERTA_DADOS = {
       "origem": "api"
     },
     {
+      "id": "shopee-22099046331",
+      "loja": "shopee",
+      "titulo": "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organizador com Adesivo",
+      "preco": 11.45,
+      "precoOriginal": 42.41,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
+      "link": "https://s.shopee.com.br/9KkSDMOdh0",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-21797631048",
+      "loja": "shopee",
+      "titulo": "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos",
+      "preco": 19.98,
+      "precoOriginal": 49.95,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
+      "link": "https://s.shopee.com.br/9V3sPfO0M3",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-23093960843",
+      "loja": "shopee",
+      "titulo": "Pasta Sanfonada Para Documento Com 12 Divisórias E Pasta Prancheta Tamanho A4 Escritório Escolar",
+      "preco": 11.45,
+      "precoOriginal": 27.26,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9elqqn7nixzee",
+      "link": "https://s.shopee.com.br/907bokPuMy",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-58203349505",
+      "loja": "shopee",
+      "titulo": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
+      "preco": 16.88,
+      "precoOriginal": 17.96,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
+      "link": "https://s.shopee.com.br/9AR213PH21",
+      "origem": "api"
+    },
+    {
       "id": "shopee-51417153718",
       "loja": "shopee",
       "titulo": "Camiseta Masculino Light T-shirt Insider",
       "preco": 54,
       "precoOriginal": 186.21,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259f-mslnrazy2k1y1f",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-mslhnyfht91jde",
       "link": "https://s.shopee.com.br/6L6sChzPSD",
       "origem": "api"
     },
@@ -246,8 +286,8 @@ window.CONECFERTA_DADOS = {
       "id": "shopee-22393516179",
       "loja": "shopee",
       "titulo": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
-      "preco": 29.9,
-      "precoOriginal": 49.83,
+      "preco": 39.92,
+      "precoOriginal": 49.9,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
       "link": "https://s.shopee.com.br/6AnS0P02nC",
       "origem": "api"
