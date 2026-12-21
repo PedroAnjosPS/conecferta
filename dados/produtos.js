@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-21T05:52:40.577Z",
+  "atualizadoEm": "2026-12-21T15:44:59.794Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -193,46 +193,6 @@ window.CONECFERTA_DADOS = {
       "origem": "manual"
     },
     {
-      "id": "shopee-22494456015",
-      "loja": "shopee",
-      "titulo": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
-      "preco": 22.37,
-      "precoOriginal": 46.6,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
-      "link": "https://s.shopee.com.br/9KkYa1ZPf3",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-40331456554",
-      "loja": "shopee",
-      "titulo": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
-      "preco": 20.37,
-      "precoOriginal": 30.4,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4",
-      "link": "https://s.shopee.com.br/9pgpAwXVeA",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-48717947960",
-      "loja": "shopee",
-      "titulo": "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequado Branco",
-      "preco": 19.98,
-      "precoOriginal": 68.9,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mt7fxycgurra13",
-      "link": "https://s.shopee.com.br/9fNOydY8z9",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-23798855636",
-      "loja": "shopee",
-      "titulo": "Fone de Ouvido TWS Sem Fio Intra-Auricular Bluetooth 5.0 Bateria Longa Estéreo HD",
-      "preco": 20.99,
-      "precoOriginal": 41.98,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82626-mj6phdnol9moe1",
-      "link": "https://s.shopee.com.br/6AnWoClT5U",
-      "origem": "api"
-    },
-    {
       "id": "shopee-22192647025",
       "loja": "shopee",
       "titulo": "caneca Kit Garrafa Térmica Vacuum Bottle Inox 500ml + 3 Xícaras Bebidas Fria ou Quente",
@@ -266,50 +226,10 @@ window.CONECFERTA_DADOS = {
       "id": "shopee-45963749827",
       "loja": "shopee",
       "titulo": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
-      "preco": 34.99,
-      "precoOriginal": 69.98,
+      "preco": 44.99,
+      "precoOriginal": 74.98,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
       "link": "https://s.shopee.com.br/AAJf2546Eq",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-22099046331",
-      "loja": "shopee",
-      "titulo": "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organizador com Adesivo",
-      "preco": 11.45,
-      "precoOriginal": 42.41,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
-      "link": "https://s.shopee.com.br/7VItFQHwMX",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-21797631048",
-      "loja": "shopee",
-      "titulo": "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos",
-      "preco": 19.98,
-      "precoOriginal": 49.95,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
-      "link": "https://s.shopee.com.br/7fcJRjHJ1a",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-23093960843",
-      "loja": "shopee",
-      "titulo": "Pasta Sanfonada Para Documento Com 12 Divisórias E Pasta Prancheta Tamanho A4 Escritório Escolar",
-      "preco": 11.45,
-      "precoOriginal": 27.26,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9elqqn7nixzee",
-      "link": "https://s.shopee.com.br/7pvje2Gfgd",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-58203349505",
-      "loja": "shopee",
-      "titulo": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
-      "preco": 16.78,
-      "precoOriginal": 17.85,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
-      "link": "https://s.shopee.com.br/5LEOfRQBlA",
       "origem": "api"
     },
     {
@@ -318,7 +238,7 @@ window.CONECFERTA_DADOS = {
       "titulo": "Camiseta Masculino Light T-shirt Insider",
       "preco": 90.72,
       "precoOriginal": 189,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259i-mslnre341czs50",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-mslhnz1zwxe07c",
       "link": "https://s.shopee.com.br/9KkYa2LoHx",
       "origem": "api"
     },
@@ -326,8 +246,8 @@ window.CONECFERTA_DADOS = {
       "id": "shopee-22393516179",
       "loja": "shopee",
       "titulo": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
-      "preco": 29.9,
-      "precoOriginal": 49.83,
+      "preco": 39.9,
+      "precoOriginal": 49.87,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
       "link": "https://s.shopee.com.br/9pgpAxJuH4",
       "origem": "api"
@@ -338,7 +258,7 @@ window.CONECFERTA_DADOS = {
       "titulo": "Daily T-shirt Insider",
       "preco": 115.37,
       "precoOriginal": 139,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reqd-m8azulf99rip90",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zw6-mimqzuhq8m4g75",
       "link": "https://s.shopee.com.br/9fNOyeKXc3",
       "origem": "api"
     },
