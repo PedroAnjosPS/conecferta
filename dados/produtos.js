@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-22T14:19:13.081Z",
+  "atualizadoEm": "2026-12-22T23:16:59.071Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -196,8 +196,8 @@ window.CONECFERTA_DADOS = {
       "id": "shopee-22494456015",
       "loja": "shopee",
       "titulo": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
-      "preco": 22.37,
-      "precoOriginal": 46.6,
+      "preco": 24.87,
+      "precoOriginal": 46.92,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
       "link": "https://s.shopee.com.br/9KkYa1ZPf3",
       "origem": "api"
@@ -230,46 +230,6 @@ window.CONECFERTA_DADOS = {
       "precoOriginal": 109.5,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-ms04vb3imy2vc7",
       "link": "https://s.shopee.com.br/8fUtwU36C6",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-22099046331",
-      "loja": "shopee",
-      "titulo": "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organizador com Adesivo",
-      "preco": 11.45,
-      "precoOriginal": 42.41,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
-      "link": "https://s.shopee.com.br/7VItFQHwMX",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-21797631048",
-      "loja": "shopee",
-      "titulo": "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos",
-      "preco": 19.98,
-      "precoOriginal": 49.95,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
-      "link": "https://s.shopee.com.br/7fcJRjHJ1a",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-23093960843",
-      "loja": "shopee",
-      "titulo": "Pasta Sanfonada Para Documento Com 12 Divisórias E Pasta Prancheta Tamanho A4 Escritório Escolar",
-      "preco": 11.45,
-      "precoOriginal": 27.26,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9elqqn7nixzee",
-      "link": "https://s.shopee.com.br/7pvje2Gfgd",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-58203349505",
-      "loja": "shopee",
-      "titulo": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
-      "preco": 14.84,
-      "precoOriginal": 17.88,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
-      "link": "https://s.shopee.com.br/5LEOfRQBlA",
       "origem": "api"
     }
   ]
