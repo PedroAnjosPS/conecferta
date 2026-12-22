@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-22T00:47:46.955Z",
+  "atualizadoEm": "2026-12-22T14:19:13.081Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -223,13 +223,13 @@ window.CONECFERTA_DADOS = {
       "origem": "api"
     },
     {
-      "id": "shopee-23798855636",
+      "id": "shopee-58200448338",
       "loja": "shopee",
-      "titulo": "Fone de Ouvido TWS Sem Fio Intra-Auricular Bluetooth 5.0 Bateria Longa Estéreo HD",
-      "preco": 25.42,
-      "precoOriginal": 41.67,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82626-mj6phdnol9moe1",
-      "link": "https://s.shopee.com.br/6AnWoClT5U",
+      "titulo": "Fone de ouvido estéreo sem fio à prova d'água com Bluetooth caixa de carregamento longa duração T70",
+      "preco": 45.99,
+      "precoOriginal": 109.5,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-ms04vb3imy2vc7",
+      "link": "https://s.shopee.com.br/8fUtwU36C6",
       "origem": "api"
     },
     {
@@ -266,8 +266,8 @@ window.CONECFERTA_DADOS = {
       "id": "shopee-58203349505",
       "loja": "shopee",
       "titulo": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
-      "preco": 14.85,
-      "precoOriginal": 17.89,
+      "preco": 14.84,
+      "precoOriginal": 17.88,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
       "link": "https://s.shopee.com.br/5LEOfRQBlA",
       "origem": "api"
