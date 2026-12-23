@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-23T06:14:30.787Z",
+  "atualizadoEm": "2026-12-23T14:03:29.592Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -193,46 +193,6 @@ window.CONECFERTA_DADOS = {
       "origem": "manual"
     },
     {
-      "id": "shopee-22494456015",
-      "loja": "shopee",
-      "titulo": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
-      "preco": 24.87,
-      "precoOriginal": 46.92,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
-      "link": "https://s.shopee.com.br/9KkYa1ZPf3",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-40331456554",
-      "loja": "shopee",
-      "titulo": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
-      "preco": 20.37,
-      "precoOriginal": 30.4,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4",
-      "link": "https://s.shopee.com.br/9pgpAwXVeA",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-48717947960",
-      "loja": "shopee",
-      "titulo": "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequado Branco",
-      "preco": 19.98,
-      "precoOriginal": 68.9,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mt7fxycgurra13",
-      "link": "https://s.shopee.com.br/9fNOydY8z9",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-58200448338",
-      "loja": "shopee",
-      "titulo": "Fone de ouvido estéreo sem fio à prova d'água com Bluetooth caixa de carregamento longa duração T70",
-      "preco": 45.99,
-      "precoOriginal": 109.5,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-ms04vb3imy2vc7",
-      "link": "https://s.shopee.com.br/8fUtwU36C6",
-      "origem": "api"
-    },
-    {
       "id": "shopee-22192647025",
       "loja": "shopee",
       "titulo": "caneca Kit Garrafa Térmica Vacuum Bottle Inox 500ml + 3 Xícaras Bebidas Fria ou Quente",
@@ -279,7 +239,7 @@ window.CONECFERTA_DADOS = {
       "preco": 11.45,
       "precoOriginal": 42.41,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
-      "link": "https://s.shopee.com.br/7VItFQHwMX",
+      "link": "https://s.shopee.com.br/5frJwmop4O",
       "origem": "api"
     },
     {
@@ -289,7 +249,7 @@ window.CONECFERTA_DADOS = {
       "preco": 19.98,
       "precoOriginal": 49.95,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
-      "link": "https://s.shopee.com.br/7fcJRjHJ1a",
+      "link": "https://s.shopee.com.br/5qAk95oBjR",
       "origem": "api"
     },
     {
@@ -299,7 +259,7 @@ window.CONECFERTA_DADOS = {
       "preco": 11.45,
       "precoOriginal": 27.26,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9elqqn7nixzee",
-      "link": "https://s.shopee.com.br/7pvje2Gfgd",
+      "link": "https://s.shopee.com.br/5LETYAq5kM",
       "origem": "api"
     },
     {
@@ -309,47 +269,7 @@ window.CONECFERTA_DADOS = {
       "preco": 16.88,
       "precoOriginal": 17.96,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
-      "link": "https://s.shopee.com.br/5LEOfRQBlA",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-51417153718",
-      "loja": "shopee",
-      "titulo": "Camiseta Masculino Light T-shirt Insider",
-      "preco": 189,
-      "precoOriginal": null,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259b-mslnrcihtxje06",
-      "link": "https://s.shopee.com.br/9KkYa2LoHx",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-22393516179",
-      "loja": "shopee",
-      "titulo": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
-      "preco": 29.9,
-      "precoOriginal": 49.83,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
-      "link": "https://s.shopee.com.br/9pgpAxJuH4",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-23793879757",
-      "loja": "shopee",
-      "titulo": "Daily T-shirt Insider",
-      "preco": 139,
-      "precoOriginal": null,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvs-mimqyela89hg71",
-      "link": "https://s.shopee.com.br/9fNOyeKXc3",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-58206364649",
-      "loja": "shopee",
-      "titulo": "Blusa Regata Alcinha Casual Verão Confortável Suplex Poliamida Com Forro",
-      "preco": 18.65,
-      "precoOriginal": 33.91,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrgp2tovku115a",
-      "link": "https://s.shopee.com.br/AAJfZZIdbA",
+      "link": "https://s.shopee.com.br/5VXtkTpSPP",
       "origem": "api"
     }
   ]
