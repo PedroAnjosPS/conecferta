@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-23T14:03:29.592Z",
+  "atualizadoEm": "2026-12-23T23:12:48.472Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -199,7 +199,7 @@ window.CONECFERTA_DADOS = {
       "preco": 34.98,
       "precoOriginal": 60.31,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m9srcfiqmq8s1a",
-      "link": "https://s.shopee.com.br/1CsvOgnrp",
+      "link": "https://s.shopee.com.br/7pvp8UGniP",
       "origem": "api"
     },
     {
@@ -209,7 +209,7 @@ window.CONECFERTA_DADOS = {
       "preco": 10,
       "precoOriginal": null,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mqxqqzgzl5vqe3",
-      "link": "https://s.shopee.com.br/W99WJetqw",
+      "link": "https://s.shopee.com.br/7KzYXZIhjK",
       "origem": "api"
     },
     {
@@ -219,7 +219,7 @@ window.CONECFERTA_DADOS = {
       "preco": 44.99,
       "precoOriginal": 80.34,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
-      "link": "https://s.shopee.com.br/LpjK0fXBv",
+      "link": "https://s.shopee.com.br/7VIyjsI4ON",
       "origem": "api"
     },
     {
@@ -229,47 +229,47 @@ window.CONECFERTA_DADOS = {
       "preco": 39.99,
       "precoOriginal": 79.98,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
-      "link": "https://s.shopee.com.br/AAJf2546Eq",
+      "link": "https://s.shopee.com.br/5frKYVP372",
       "origem": "api"
     },
     {
-      "id": "shopee-22099046331",
+      "id": "shopee-51417153718",
       "loja": "shopee",
-      "titulo": "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organizador com Adesivo",
-      "preco": 11.45,
-      "precoOriginal": 42.41,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
-      "link": "https://s.shopee.com.br/5frJwmop4O",
+      "titulo": "Camiseta Masculino Light T-shirt Insider",
+      "preco": 115.29,
+      "precoOriginal": 189,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-mslnrempg8i002",
+      "link": "https://s.shopee.com.br/9KkYa2LoHx",
       "origem": "api"
     },
     {
-      "id": "shopee-21797631048",
+      "id": "shopee-22393516179",
       "loja": "shopee",
-      "titulo": "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos",
-      "preco": 19.98,
-      "precoOriginal": 49.95,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
-      "link": "https://s.shopee.com.br/5qAk95oBjR",
+      "titulo": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
+      "preco": 39.92,
+      "precoOriginal": 49.9,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
+      "link": "https://s.shopee.com.br/9pgpAxJuH4",
       "origem": "api"
     },
     {
-      "id": "shopee-23093960843",
+      "id": "shopee-23793879757",
       "loja": "shopee",
-      "titulo": "Pasta Sanfonada Para Documento Com 12 Divisórias E Pasta Prancheta Tamanho A4 Escritório Escolar",
-      "preco": 11.45,
-      "precoOriginal": 27.26,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9elqqn7nixzee",
-      "link": "https://s.shopee.com.br/5LETYAq5kM",
+      "titulo": "Daily T-shirt Insider",
+      "preco": 139,
+      "precoOriginal": null,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zuv-mimqz9sdyk8zd7",
+      "link": "https://s.shopee.com.br/9fNOyeKXc3",
       "origem": "api"
     },
     {
-      "id": "shopee-58203349505",
+      "id": "shopee-58206364649",
       "loja": "shopee",
-      "titulo": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
-      "preco": 16.88,
-      "precoOriginal": 17.96,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
-      "link": "https://s.shopee.com.br/5VXtkTpSPP",
+      "titulo": "Blusa Regata Alcinha Casual Verão Confortável Suplex Poliamida Com Forro",
+      "preco": 18.65,
+      "precoOriginal": 33.91,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrgp2tovku115a",
+      "link": "https://s.shopee.com.br/AAJfZZIdbA",
       "origem": "api"
     }
   ]
