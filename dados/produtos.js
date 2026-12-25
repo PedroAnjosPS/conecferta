@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-24T18:55:49.085Z",
+  "atualizadoEm": "2026-12-25T06:24:19.929Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -193,6 +193,46 @@ window.CONECFERTA_DADOS = {
       "origem": "manual"
     },
     {
+      "id": "shopee-22494456015",
+      "loja": "shopee",
+      "titulo": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
+      "preco": 24.87,
+      "precoOriginal": 46.92,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
+      "link": "https://s.shopee.com.br/8VBWP9lLzv",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-58214853079",
+      "loja": "shopee",
+      "titulo": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
+      "preco": 19.99,
+      "precoOriginal": 68.93,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
+      "link": "https://s.shopee.com.br/8fUwbSkiey",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-40331456554",
+      "loja": "shopee",
+      "titulo": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
+      "preco": 20.37,
+      "precoOriginal": 30.4,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4",
+      "link": "https://s.shopee.com.br/8poMnlk5K1",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-48717947960",
+      "loja": "shopee",
+      "titulo": "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequado Branco",
+      "preco": 19.98,
+      "precoOriginal": 68.9,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mt7fxycgurra13",
+      "link": "https://s.shopee.com.br/907n04jRz4",
+      "origem": "api"
+    },
+    {
       "id": "shopee-22192647025",
       "loja": "shopee",
       "titulo": "caneca Kit Garrafa Térmica Vacuum Bottle Inox 500ml + 3 Xícaras Bebidas Fria ou Quente",
@@ -278,7 +318,7 @@ window.CONECFERTA_DADOS = {
       "titulo": "Camiseta Masculino Light T-shirt Insider",
       "preco": 115.29,
       "precoOriginal": 189,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259f-mslnrazy2k1y1f",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-mslnrbijquiu34",
       "link": "https://s.shopee.com.br/1gLCGc2IkD",
       "origem": "api"
     },
@@ -286,8 +326,8 @@ window.CONECFERTA_DADOS = {
       "id": "shopee-22393516179",
       "loja": "shopee",
       "titulo": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
-      "preco": 39.9,
-      "precoOriginal": 49.87,
+      "preco": 39.92,
+      "precoOriginal": 49.9,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
       "link": "https://s.shopee.com.br/1W1m4J2w5C",
       "origem": "api"
@@ -298,7 +338,7 @@ window.CONECFERTA_DADOS = {
       "titulo": "Daily T-shirt Insider",
       "preco": 169,
       "precoOriginal": null,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvx-mimqxns395oicb",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zuv-mimqz9sdyk8zd7",
       "link": "https://s.shopee.com.br/1LiLs03ZQB",
       "origem": "api"
     },
