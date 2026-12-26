@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-26T13:25:02.210Z",
+  "atualizadoEm": "2026-12-26T22:00:53.783Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -192,52 +192,12 @@
       "origem": "manual"
     },
     {
-      "id": "shopee-22099046331",
-      "loja": "shopee",
-      "titulo": "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organizador com Adesivo",
-      "preco": 11.45,
-      "precoOriginal": 42.41,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
-      "link": "https://s.shopee.com.br/3BA03MezZI",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-21797631048",
-      "loja": "shopee",
-      "titulo": "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos",
-      "preco": 19.98,
-      "precoOriginal": 49.95,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
-      "link": "https://s.shopee.com.br/30qZr3fcuH",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-23093960843",
-      "loja": "shopee",
-      "titulo": "Pasta Sanfonada Para Documento Com 12 Divisórias E Pasta Prancheta Tamanho A4 Escritório Escolar",
-      "preco": 11.45,
-      "precoOriginal": 27.26,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9elqqn7nixzee",
-      "link": "https://s.shopee.com.br/2qX9ekgGFG",
-      "origem": "api"
-    },
-    {
-      "id": "shopee-58203349505",
-      "loja": "shopee",
-      "titulo": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
-      "preco": 16.88,
-      "precoOriginal": 17.96,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
-      "link": "https://s.shopee.com.br/2gDjSRgtaF",
-      "origem": "api"
-    },
-    {
       "id": "shopee-51417153718",
       "loja": "shopee",
       "titulo": "Camiseta Masculino Light T-shirt Insider",
       "preco": 115.29,
       "precoOriginal": 189,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259i-mslho0ubry14d7",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259c-mslhqjs9rqip42",
       "link": "https://s.shopee.com.br/1gLCGc2IkD",
       "origem": "api"
     },
@@ -257,7 +217,7 @@
       "titulo": "Daily T-shirt Insider",
       "preco": 169,
       "precoOriginal": null,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvv-mimqxyvho0zled",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zwq-mimqz2ch6pkz1d",
       "link": "https://s.shopee.com.br/1LiLs03ZQB",
       "origem": "api"
     },
