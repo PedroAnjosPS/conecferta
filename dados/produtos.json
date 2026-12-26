@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T18:49:31.704Z",
+  "atualizadoEm": "2026-12-26T06:11:26.993Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -190,6 +190,126 @@
       "imagem": "https://down-br.img.susercontent.com/file/br-11134201-820lg-mujfnfg79dky04.webp",
       "link": "https://s.shopee.com.br/1W1KkvqlGP",
       "origem": "manual"
+    },
+    {
+      "id": "shopee-22192647025",
+      "loja": "shopee",
+      "titulo": "caneca Kit Garrafa Térmica Vacuum Bottle Inox 500ml + 3 Xícaras Bebidas Fria ou Quente",
+      "preco": 34.98,
+      "precoOriginal": 60.31,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m9srcfiqmq8s1a",
+      "link": "https://s.shopee.com.br/8Ks6Cr3FAE",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-58201874378",
+      "loja": "shopee",
+      "titulo": "Tampa com canudo para Copo Termico 1200ML, com canudo Flip para Drinks (NAO VEM COPO)",
+      "preco": 10,
+      "precoOriginal": null,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mqxqqzgzl5vqe3",
+      "link": "https://s.shopee.com.br/8VBWPA2bpH",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-52858085838",
+      "loja": "shopee",
+      "titulo": "Garrafa Térmica Cabo Madeira Para Café 1l",
+      "preco": 44.99,
+      "precoOriginal": 80.34,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
+      "link": "https://s.shopee.com.br/7KzZ1173C4",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-45963749827",
+      "loja": "shopee",
+      "titulo": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
+      "preco": 39.99,
+      "precoOriginal": 79.98,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
+      "link": "https://s.shopee.com.br/7VIzDK6Pr7",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-22099046331",
+      "loja": "shopee",
+      "titulo": "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organizador com Adesivo",
+      "preco": 11.45,
+      "precoOriginal": 42.41,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
+      "link": "https://s.shopee.com.br/3BA03MezZI",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-21797631048",
+      "loja": "shopee",
+      "titulo": "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos",
+      "preco": 19.98,
+      "precoOriginal": 49.95,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
+      "link": "https://s.shopee.com.br/30qZr3fcuH",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-23093960843",
+      "loja": "shopee",
+      "titulo": "Pasta Sanfonada Para Documento Com 12 Divisórias E Pasta Prancheta Tamanho A4 Escritório Escolar",
+      "preco": 11.45,
+      "precoOriginal": 27.26,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9elqqn7nixzee",
+      "link": "https://s.shopee.com.br/2qX9ekgGFG",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-58203349505",
+      "loja": "shopee",
+      "titulo": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
+      "preco": 16.88,
+      "precoOriginal": 17.96,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
+      "link": "https://s.shopee.com.br/2gDjSRgtaF",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-51417153718",
+      "loja": "shopee",
+      "titulo": "Camiseta Masculino Light T-shirt Insider",
+      "preco": 115.29,
+      "precoOriginal": 189,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259i-mslho0ubry14d7",
+      "link": "https://s.shopee.com.br/1gLCGc2IkD",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-22393516179",
+      "loja": "shopee",
+      "titulo": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
+      "preco": 39.92,
+      "precoOriginal": 49.9,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
+      "link": "https://s.shopee.com.br/1W1m4J2w5C",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-23793879757",
+      "loja": "shopee",
+      "titulo": "Daily T-shirt Insider",
+      "preco": 169,
+      "precoOriginal": null,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvv-mimqxyvho0zled",
+      "link": "https://s.shopee.com.br/1LiLs03ZQB",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-58206364649",
+      "loja": "shopee",
+      "titulo": "Blusa Regata Alcinha Casual Verão Confortável Suplex Poliamida Com Forro",
+      "preco": 18.65,
+      "precoOriginal": 33.91,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrgp2tovku115a",
+      "link": "https://s.shopee.com.br/2VuJG8z83Q",
+      "origem": "api"
     }
   ]
 }
