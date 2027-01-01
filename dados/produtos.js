@@ -1,6 +1,6 @@
 // Arquivo gerado automaticamente por scripts/atualizar-ofertas.mjs — não edite à mão.
 window.CONECFERTA_DADOS = {
-  "atualizadoEm": "2026-12-31T19:58:18.923Z",
+  "atualizadoEm": "2027-01-01T07:12:38.733Z",
   "produtos": [
     {
       "id": "https://meli.la/1NixPWq",
@@ -193,43 +193,83 @@ window.CONECFERTA_DADOS = {
       "origem": "manual"
     },
     {
-      "id": "shopee-51417153718",
+      "id": "shopee-22494456015",
       "loja": "shopee",
-      "titulo": "Camiseta Masculino Light T-shirt Insider",
-      "preco": 121,
-      "precoOriginal": 189.06,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-mslhnyfht91jde",
-      "link": "https://s.shopee.com.br/6VQdDSVLL1",
+      "titulo": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
+      "preco": 24.87,
+      "precoOriginal": 46.92,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
+      "link": "https://s.shopee.com.br/5LEhRyIBgt",
       "origem": "api"
     },
     {
-      "id": "shopee-22393516179",
+      "id": "shopee-58214853079",
       "loja": "shopee",
-      "titulo": "Conjunto Infantil Masculino De Verão - Camisa + Bermuda - Tamanho 2 Ao 12 Anos",
-      "preco": 39.9,
-      "precoOriginal": 49.87,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtgzc9pi8lc1d5",
-      "link": "https://s.shopee.com.br/5LEfpJZmho",
+      "titulo": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
+      "preco": 19.99,
+      "precoOriginal": 68.93,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
+      "link": "https://s.shopee.com.br/5AvHFfIp1s",
       "origem": "api"
     },
     {
-      "id": "shopee-23793879757",
+      "id": "shopee-40331456554",
       "loja": "shopee",
-      "titulo": "Daily T-shirt Insider",
-      "preco": 169,
-      "precoOriginal": null,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mimqyksts74070",
-      "link": "https://s.shopee.com.br/5VY61cZ9Mr",
+      "titulo": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
+      "preco": 20.37,
+      "precoOriginal": 30.4,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4",
+      "link": "https://s.shopee.com.br/50br3MJSMr",
       "origem": "api"
     },
     {
-      "id": "shopee-58206364649",
+      "id": "shopee-48717947960",
       "loja": "shopee",
-      "titulo": "Blusa Regata Alcinha Casual Verão Confortável Suplex Poliamida Com Forro",
-      "preco": 18.65,
-      "precoOriginal": 33.91,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrgp2tovku115a",
-      "link": "https://s.shopee.com.br/5frWDvYW1u",
+      "titulo": "Fone De Ouvido Inpods 13 Bluetooth Sem Fio Com Microfone Fones esportivos Adequado Branco",
+      "preco": 19.98,
+      "precoOriginal": 68.9,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mt7fxycgurra13",
+      "link": "https://s.shopee.com.br/4qIQr3K5hq",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-22099046331",
+      "loja": "shopee",
+      "titulo": "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organizador com Adesivo",
+      "preco": 11.45,
+      "precoOriginal": 42.41,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
+      "link": "https://s.shopee.com.br/2VuW4lg6Yk",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-21797631048",
+      "loja": "shopee",
+      "titulo": "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos",
+      "preco": 19.98,
+      "precoOriginal": 49.95,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
+      "link": "https://s.shopee.com.br/2Lb5sSgjtj",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-23093960843",
+      "loja": "shopee",
+      "titulo": "Pasta Sanfonada Para Documento Com 12 Divisórias E Pasta Prancheta Tamanho A4 Escritório Escolar",
+      "preco": 11.45,
+      "precoOriginal": 27.26,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9elqqn7nixzee",
+      "link": "https://s.shopee.com.br/1W1ysvjuaa",
+      "origem": "api"
+    },
+    {
+      "id": "shopee-58203349505",
+      "loja": "shopee",
+      "titulo": "Porta Frios Duplo Preto para Presunto e Queijo Com Fundo Removível Para Conservar e Organizar a Geladeira Hermetico",
+      "preco": 17.71,
+      "precoOriginal": 17.89,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
+      "link": "https://s.shopee.com.br/1LiYgckXvZ",
       "origem": "api"
     }
   ]
